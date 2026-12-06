@@ -1,24 +1,14 @@
-# JavaScript Homework 07 Template
+# JavaScript Homework 07
 
-Стартові файли для виконання домашнього завдання №7 курсу JavaScript.
+Exercises on DOM traversal, element creation, form handling, input events, and
+click events.
 
-Репозиторій містить готову HTML-розмітку, стилі та підключені JavaScript-файли
-для кожного завдання.
+## Tasks
 
-## Як розпочати роботу
+- `js/task-1.js` — count categories and their list items.
+- `js/task-2.js` — build the image gallery from data.
+- `js/task-3.js` — update the greeting from the name input.
+- `js/task-4.js` — validate and handle the login form.
+- `js/task-5.js` — change the page background to a random color.
 
-1. Натисни **Use this template**.
-2. Обери **Create a new repository**.
-3. Назви свій репозиторій `goit-js-hw-07`.
-4. Зроби репозиторій публічним.
-5. Склонуй створений репозиторій на комп’ютер.
-6. Відкрий проєкт у редакторі коду.
-7. Виконуй кожне завдання у відповідному JavaScript-файлі.
-
-## Важливо
-
-- Не змінюй готову HTML-розмітку завдань.
-- Виконуй завдання у файлах `js/task-1.js` — `js/task-5.js`.
-- Додавай стилі відповідно до макетів.
-- Перевіряй, щоб у консолі не було помилок і попереджень.
-- Назва студентського репозиторію має бути `goit-js-hw-07`.
+Open `index.html` to choose a task. Each task page loads its own script.
